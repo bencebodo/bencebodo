@@ -5,10 +5,10 @@ Automation QA Engineer with a developer's mindset. I specialize in building robu
 
 ---
 
-### 🛠 Tech Stack
-I love working with modern technologies to ensure software quality and reliability:
+### Tech Stack
 
 **Languages & Frameworks**
+
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
