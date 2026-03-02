@@ -31,6 +31,7 @@ I love working with modern technologies to ensure software quality and reliabili
 ![WireMock](https://img.shields.io/badge/WireMock-800080?style=for-the-badge&logo=wiremock&logoColor=white)
 
 **DevOps & Tools**
+
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/jenkins-%23D24939.svg?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
