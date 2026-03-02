@@ -18,12 +18,14 @@ I love working with modern technologies to ensure software quality and reliabili
 ![BDD](https://img.shields.io/badge/BDD-Gherkin-green?style=for-the-badge&logo=cucumber&logoColor=white)
 
 **UI Testing & Tools**
+
 ![Selenium](https://img.shields.io/badge/-Selenium-%43B02A?style=for-the-badge&logo=Selenium&logoColor=white)
-![Playwright](https://img.shields.io/badge/-Playwright-%2EAD641?style=for-the-badge&logo=Playwright&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD6F?style=for-the-badge&logo=Playwright&logoColor=white)
 ![Appium](https://img.shields.io/badge/-Appium-61DAFB?style=for-the-badge&logo=Appium&logoColor=white)
 
 **API Testing & Tools**
-![Playwright](https://img.shields.io/badge/-Playwright-%2EAD641?style=for-the-badge&logo=Playwright&logoColor=white)
+
+![Playwright](https://img.shields.io/badge/Playwright-2EAD6F?style=for-the-badge&logo=Playwright&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST--API-025E8C?style=for-the-badge&logo=api&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![WireMock](https://img.shields.io/badge/WireMock-800080?style=for-the-badge&logo=wiremock&logoColor=white)
